@@ -197,6 +197,7 @@ section{
     transform: translateY(-10px);
 }
 
+/*---Inicia la sección de responsive---*/
 @media (max-width: 1850px){
     header{
         padding: 15px 8%;
@@ -332,7 +333,3 @@ section{
         transform: translateY(0);
     }
 }
-
-/*Solo falta continuar con el menú desplegable lateral, para poder terminar la fase final*/
-
-

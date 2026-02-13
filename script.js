@@ -1,8 +1,8 @@
-let meu = document.querySelector('#menu-icon');
+let menu = document.querySelector('#menu-icon');
 let navbar = document.querySelector('.navbar');
 
-menubar.onclick = () => {
-    menubar.classList.toggle('bx-x');
+menu.onclick = () => {
+    menu.classList.toggle('bx-x');
     navbar.classList.toggle('open')
 };
 
